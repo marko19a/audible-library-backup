@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+audible.json
+config.toml
+*.aax
+*.aaxc
+*.voucher

@@ -1,0 +1,4 @@
+audible-cli==0.6.0
+audible==0.13.1
+flask>=3.0
+ffmpy>=1.0
