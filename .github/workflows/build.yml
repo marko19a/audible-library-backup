@@ -19,7 +19,7 @@ jobs:
             name: AudibleLibraryBackup-Windows.exe
           - os: macos-latest
             name: AudibleLibraryBackup-macOS
-          - os: ubuntu-latest
+          - os: ubuntu-22.04  # older glibc, so the app runs on more Linux systems (Debian 12, Ubuntu 22.04+)
             name: AudibleLibraryBackup-Linux
     runs-on: ${{ matrix.os }}
     steps:
@@ -39,7 +39,7 @@ jobs:
             macos-latest)
               url=https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-darwin-arm64
               out=ffmpeg ;;
-            ubuntu-latest)
+            ubuntu-22.04)
               url=https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-linux-x64
               out=ffmpeg ;;
           esac
